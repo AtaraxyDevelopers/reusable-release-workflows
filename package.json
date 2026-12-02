@@ -1,6 +1,6 @@
 {
   "name": "@ataraxydevelopers/reusable-release-workflows",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Reusable GitHub Actions workflows with a working Node.js package and release validation.",
   "type": "module",
   "engines": {
